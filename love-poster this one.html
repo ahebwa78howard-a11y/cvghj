@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Howard to Joie</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #ffe9f0, #f9e3e9 35%, #fff7f9 100%);
+      color: #4a2a34;
+      display: grid;
+      place-items: center;
+      padding: 32px;
+    }
+    .poster {
+      max-width: 960px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid rgba(183, 124, 136, 0.24);
+      border-radius: 36px;
+      box-shadow: 0 28px 70px rgba(107, 65, 84, 0.16);
+      overflow: hidden;
+    }
+    .poster-hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 36px;
+      padding: 44px;
+      align-items: center;
+    }
+    .poster-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .poster-copy h1 {
+      margin: 0;
+      font-size: clamp(3rem, 4.5vw, 5rem);
+      line-height: 0.92;
+    }
+    .poster-copy p {
+      margin: 0;
+      font-size: 1.18rem;
+      line-height: 1.8;
+      color: #705055;
+    }
+    .poster-copy .message {
+      background: #fff1f7;
+      border-left: 6px solid #d16382;
+      padding: 24px;
+      border-radius: 24px;
+    }
+    .poster-copy .signature {
+      margin-top: 12px;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #8b4158;
+    }
+    .poster-art {
+      display: grid;
+      gap: 18px;
+      justify-items: center;
+    }
+    .poster-art img {
+      width: 100%;
+      max-width: 320px;
+      display: block;
+      border-radius: 28px;
+      box-shadow: 0 18px 40px rgba(169, 96, 124, 0.18);
+    }
+    .poster-footer {
+      padding: 0 44px 42px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      color: #7a4f66;
+      font-size: 0.98rem;
+    }
+    .poster-footer strong {
+      color: #d24d75;
+    }
+    @media (max-width: 860px) {
+      .poster-hero {
+        grid-template-columns: 1fr;
+      }
+      .poster-art img {
+        max-width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <article class="poster">
+    <div class="poster-hero">
+      <div class="poster-copy">
+        <div class="intro">
+          <p><strong>To my Joie,</strong></p>
+        </div>
+        <h1>I love you more than words can say.</h1>
+        <div class="message">
+          <p>Every day with you feels brighter, softer, and more beautiful. Your smile is my favorite sunrise and your heart is the warmest home I know. I love you so much, Joie.</p>
+        </div>
+        <div class="signature">With all my love, Howard 💖</div>
+      </div>
+      <div class="poster-art">
+        <img src="images/rose.svg" alt="Hand-drawn rose" />
+        <img src="images/heart-balloons.svg" alt="Heart balloons illustration" />
+      </div>
+    </div>
+    <div class="poster-footer">
+      <span>Designed just for you.</span>
+      <span><strong>Howard → Joie</strong></span>
+    </div>
+  </article>
+</body>
+</html>
